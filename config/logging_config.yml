@@ -1,0 +1,25 @@
+version: 1
+disable_existing_loggers: false
+formatters:
+  standard:
+    format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+handlers:
+  console:
+    class: logging.StreamHandler
+    level: INFO
+    formatter: standard
+  file:
+    class: logging.handlers.RotatingFileHandler
+    level: DEBUG
+    formatter: standard
+    filename: /var/log/healthcare_pipeline/pipeline.log
+    maxBytes: 10485760
+    backupCount: 5
+loggers:
+  APIClient: {level: INFO, handlers: [console, file]}
+  CMSIngestion: {level: INFO, handlers: [console, file]}
+  OpenFDAIngestion: {level: INFO, handlers: [console, file]}
+  S3Utils: {level: INFO, handlers: [console, file]}
+root:
+  level: INFO
+  handlers: [console, file]

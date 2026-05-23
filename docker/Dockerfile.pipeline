@@ -1,0 +1,8 @@
+FROM python:3.11-slim
+WORKDIR /opt/pipeline
+RUN apt-get update && apt-get install -y --no-install-recommends gcc && rm -rf /var/lib/apt/lists/*
+COPY ingestion/requirements.txt /tmp/req.txt
+RUN pip install --no-cache-dir -r /tmp/req.txt boto3
+COPY ingestion/ /opt/pipeline/ingestion/
+COPY aws/ /opt/pipeline/aws/
+COPY config/ /opt/pipeline/config/

@@ -1,0 +1,25 @@
+version: 2
+models:
+  - name: fact_prescriptions
+    description: "Prescription-level fact table (Kimball star schema)"
+    columns:
+      - name: prescription_key
+        tests: [not_null, unique]
+      - name: provider_key
+        tests: [not_null, {relationships: {to: ref('dim_providers'), field: provider_key}}]
+      - name: drug_key
+        tests: [not_null, {relationships: {to: ref('dim_drugs'), field: drug_key}}]
+  - name: dim_providers
+    columns:
+      - name: provider_key
+        tests: [not_null, unique]
+      - name: npi
+        tests: [not_null]
+  - name: dim_drugs
+    columns:
+      - name: drug_key
+        tests: [not_null, unique]
+  - name: agg_drug_safety
+    columns:
+      - name: drug_name
+        tests: [not_null]

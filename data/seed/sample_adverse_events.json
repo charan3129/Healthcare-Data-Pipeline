@@ -1,0 +1,62 @@
+[
+  {
+    "safety_report_id": "10001",
+    "receive_date": "20240115",
+    "serious": "1",
+    "patient_age": "65",
+    "patient_sex": "1",
+    "drug_name": "HUMIRA",
+    "drug_indication": "Rheumatoid Arthritis",
+    "reaction_description": "Injection site reaction",
+    "outcome": "1",
+    "country": "US"
+  },
+  {
+    "safety_report_id": "10002",
+    "receive_date": "20240120",
+    "serious": "2",
+    "patient_age": "72",
+    "patient_sex": "2",
+    "drug_name": "ELIQUIS",
+    "drug_indication": "Atrial Fibrillation",
+    "reaction_description": "Gastrointestinal haemorrhage",
+    "outcome": "1",
+    "country": "US"
+  },
+  {
+    "safety_report_id": "10003",
+    "receive_date": "20240125",
+    "serious": "1",
+    "patient_age": "58",
+    "patient_sex": "1",
+    "drug_name": "KEYTRUDA",
+    "drug_indication": "Non-small cell lung cancer",
+    "reaction_description": "Pneumonitis",
+    "outcome": "2",
+    "country": "US"
+  },
+  {
+    "safety_report_id": "10004",
+    "receive_date": "20240130",
+    "serious": "2",
+    "patient_age": "45",
+    "patient_sex": "2",
+    "drug_name": "OZEMPIC",
+    "drug_indication": "Type 2 Diabetes",
+    "reaction_description": "Nausea",
+    "outcome": "1",
+    "country": "US"
+  },
+  {
+    "safety_report_id": "10005",
+    "receive_date": "20240205",
+    "serious": "1",
+    "patient_age": "80",
+    "patient_sex": "1",
+    "drug_name": "REVLIMID",
+    "drug_indication": "Multiple Myeloma",
+    "reaction_description": "Neutropenia",
+    "outcome": "2",
+    "country": "US"
+  }
+]

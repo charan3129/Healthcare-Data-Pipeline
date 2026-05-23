@@ -1,0 +1,6 @@
+npi,provider_last_name,provider_first_name,provider_credential,provider_entity_type,provider_city,provider_state,specialty_description,drug_name,generic_name,total_claim_count,total_drug_cost,total_day_supply,bene_count
+1234567890,SMITH,JOHN,MD,I,NEW YORK,NY,Internal Medicine,LIPITOR,ATORVASTATIN,250,12500.50,7500,180
+2345678901,JONES,SARAH,DO,I,LOS ANGELES,CA,Family Practice,METFORMIN HCL,METFORMIN,180,3600.00,5400,120
+3456789012,WILLIAMS,ROBERT,MD,I,CHICAGO,IL,Cardiology,ELIQUIS,APIXABAN,95,47500.00,2850,70
+4567890123,BROWN,LISA,NP,I,HOUSTON,TX,Nurse Practitioner,LISINOPRIL,LISINOPRIL,320,4800.00,9600,200
+5678901234,DAVIS,MICHAEL,MD,I,PHOENIX,AZ,Psychiatry,LEXAPRO,ESCITALOPRAM,150,22500.00,4500,100

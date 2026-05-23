@@ -1,0 +1,12 @@
+name: healthcare_checkpoint
+config_version: 1.0
+run_name_template: "healthcare_run_%Y%m%d_%H%M%S"
+action_list:
+  - name: store_validation_result
+    action: {class_name: StoreValidationResultAction}
+  - name: update_data_docs
+    action: {class_name: UpdateDataDocsAction}
+validations:
+  - expectation_suite_name: prescriber_suite
+  - expectation_suite_name: safety_suite
+  - expectation_suite_name: analytics_suite
